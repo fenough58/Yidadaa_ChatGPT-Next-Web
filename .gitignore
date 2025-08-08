@@ -49,3 +49,10 @@ masks.json
 
 # mcp config
 app/mcp/mcp_config.json
+
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.keystore
